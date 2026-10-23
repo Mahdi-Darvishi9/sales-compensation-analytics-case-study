@@ -46,7 +46,7 @@ Parameters ───────────────────────
 
 - Currency is computed in **USD** and converted at the end for display in the rep's local currency.
 - `2099-12-31` in the synthetic roster is an explicit placeholder for no known end date.
-- Formulas retain fractional cents; displayed currency uses two decimals.
+- Intermediate tier calculations retain precision; this fictional demo rounds each representative's final commission to two decimals before payout aggregation, then rounds local-currency conversions to two decimals.
 - The manager rollup is **not additive** to unique business revenue.
 - Blue inputs are intended for scenario changes; formula outputs are styled separately.
 - A `CONTROLLED` validation result means an intentionally planted anomaly is being detected and excluded.
