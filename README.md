@@ -19,7 +19,7 @@ The goal was not simply to calculate a payout total. It was to make the process 
 
 **[Original workbook technical architecture](docs/ORIGINAL_MODEL_ARCHITECTURE.md)** — a walkthrough of the actual 27-sheet assessment model, its 11 source tabs, 107,052 shift records, canonical account mapping, commission calculations, scenario analysis, and validation controls.
 
-The **full model is the primary portfolio project**. An optimized, post-submission QA-reviewed workbook has been prepared separately, reducing file size from approximately 298 MB to 24.6 MB without deleting populated model rows. **It has not yet been uploaded to this repository.** Its source records remain company-provided, so publication requires a separate decision.
+The **full model is the primary portfolio project**. The optimized, post-submission QA-reviewed workbook is available here: **[Download the full Excel model](workbook/Sales_Compensation_Portfolio_Reviewed_NOT_SANITIZED.xlsx)** (approximately 29.6 MB). It preserves the populated model rows and formula architecture. GitHub does not preview this large Excel file inline; select **View raw** or **Download raw file** to open it in Microsoft Excel 365. Its source records remain company-provided, so making the repository public requires a separate redistribution decision.
 
 ## Business Challenge
 
