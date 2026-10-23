@@ -1,2 +1,97 @@
-# sales-compensation-analytics-case-study
-Excel-based sales compensation analytics case study covering commission modeling for 80 sales representatives, multi-source data integration, payout validation, exception analysis, and financial scenario modeling.
+# Sales Compensation Analytics & Commission Modeling
+
+**Excel | Sales Compensation | Data Reconciliation | Financial Modeling | Scenario Analysis**
+
+> **Project type:** Sales Compensation Analyst hiring case study  
+> **Compensation period:** June 2026  
+> **Scope:** 80 sales representatives across individual contributor and leadership roles  
+> **Primary tool:** Microsoft Excel
+
+## Project Overview
+
+Developed a dynamic, formula-driven Excel model to calculate and validate monthly sales commissions for **80 representatives** in a simulated healthcare staffing marketplace.
+
+The assessment involved integrating disconnected CRM, employee, account ownership, operational activity, and billing datasets; interpreting a detailed compensation plan; and producing traceable payout calculations, an exceptions ledger, and a compensation-plan scenario analysis.
+
+The goal was not simply to calculate a payout total. It was to make the process **accurate, explainable, auditable, and repeatable**.
+
+## Business Challenge
+
+Sales compensation calculations can become unreliable when:
+
+- CRM opportunities and operational accounts have one-to-many relationships that duplicate records during joins.
+- Different compensation components recognize revenue on different dates.
+- Ownership, employment status, ramp eligibility, and reporting relationships affect who receives credit.
+- Billing adjustments and unusual account activity require investigation.
+- Ambiguous plan language requires documented assumptions and escalation rather than silent interpretation.
+
+The project required turning these fragmented inputs and business rules into a structured monthly compensation workflow.
+
+## Analytical Approach
+
+### 1. Data integration and reconciliation
+
+- Organized source data from the sales roster, HR, CRM opportunities, account mapping, shift activity, billing credits, and plan reference tables.
+- Established a consistent account-level calculation structure to avoid duplicated revenue attribution.
+- Checked source relationships, ownership fields, eligibility dates, and data completeness.
+
+### 2. Commission modeling
+
+Built interconnected Excel calculations to apply the case-study compensation plan, including:
+
+- **Account Executives:** New-customer revenue recognition, time-based performance windows, applicable net-terms adjustments, GTM account treatment, and tiered accelerators.
+- **Account Managers:** Existing-customer net revenue, approved billing credits, and retention SPIFF eligibility.
+- **Employment and ramp rules:** Start dates, departures, ramp floors, and incentive eligibility.
+- **Sales leadership:** Manager and director compensation based on eligible reporting-chain rollups.
+- **Payout reporting:** Commission calculations in USD with conversion to applicable local currencies.
+
+### 3. Validation and exception management
+
+Created a validation and exceptions workflow to distinguish calculated payouts from items requiring further investigation or business-owner approval.
+
+Each material issue was evaluated for its root cause, affected records or representatives, potential financial impact, and recommended treatment.
+
+### 4. Plan-change scenario analysis
+
+Modeled a proposed change to SMB Account Executive accelerator multipliers and compared the resulting commission expense with the baseline plan.
+
+## Selected Results
+
+| Finding | Modeled outcome |
+| --- | ---: |
+| Representatives covered | **80** |
+| Potential commission overstatement from incorrect data joins | **$43,052.51** |
+| Representatives with payout changes under the incorrect-join sensitivity | **52** |
+| Incremental commission expense under the proposed accelerator scenario | **$1,632.45** |
+| SMB Account Executives affected by that scenario | **13** |
+
+**Important:** The $43,052.51 figure represents a **modeled potential overstatement risk** under an incorrect data-joining approach—not an actual overpayment or recovered amount. The $1,632.45 figure is a **hypothetical plan-change scenario**, not an implemented compensation-plan change.
+
+## Workbook Design Principles
+
+The Excel model was organized around separate layers for:
+
+1. **Source inputs** — original extracts and plan reference tables.
+2. **Calculations** — account, activity, billing, and representative-level commission logic.
+3. **Controls and exceptions** — reconciliation checks, validation flags, and documented assumptions.
+4. **Outputs** — representative payout reporting and plan-change comparisons.
+
+This separation was intended to make results traceable to underlying records and easier for another analyst to review or update.
+
+## Skills Demonstrated
+
+- **Excel modeling:** Multi-sheet formula architecture, lookups, conditional calculations, parameterized logic, and scenario comparisons.
+- **Data quality:** Multi-source reconciliation, duplicate detection, validation controls, and root-cause investigation.
+- **Sales compensation:** Revenue attribution, commission eligibility, accelerators, ramp treatment, SPIFFs, and management rollups.
+- **Financial analysis:** Quantification of payout sensitivities and incentive-plan cost changes.
+- **Business communication:** Exception documentation, escalation recommendations, and clear explanations of financial impacts.
+
+## Project Context and Data Availability
+
+This work was completed as a **hiring assessment using company-provided, realistic case-study data**. It was **not a live payroll implementation or an administered production commission cycle**.
+
+The original assessment datasets and submitted workbook are not included in this repository. They should not be redistributed publicly without appropriate permission. A sanitized demonstration of the modeling approach may be added separately.
+
+---
+
+*Portfolio project focused on the accuracy, traceability, and business judgment required in sales compensation analytics.*
