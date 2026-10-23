@@ -120,7 +120,7 @@ For non-ramping AEs, the illustrative commission calculation is:
  +MAX(0,credited_NR-threshold_2)*base_rate*multiplier_2
 ```
 
-The workbook implements this with cell references in `Payouts!K`, not hardcoded plan values. The sample `AE101` has **$5,850** in credited revenue and **$357.375** in unrounded baseline commission (displayed as **$357.38**). The hypothetical revised accelerators produce **$386.25**, a **$28.875** increase (displayed as **$28.88**).
+The workbook implements this with cell references in `Payouts!K`, not hardcoded plan values. The sample `AE101` has **$5,850** in credited revenue and **$357.38** in final baseline commission after a synthetic two-decimal payout rounding rule. The hypothetical revised accelerators produce **$386.25**, a **$28.87** increase after final-payout rounding.
 
 The fictional `AE102` is ramping. The demonstration uses a simplified month-end ramp test and a credited-revenue floor; the rep does not receive accelerators while ramping.
 
@@ -128,7 +128,7 @@ The fictional `AE102` is ramping. The demonstration uses a simplified month-end 
 
 - `May_Book` supplies **invented same-book prior-month comparison figures**. `Payouts!M` awards the fictional AM SPIFF when the current eligible book meets the assumed retention threshold and the rep is not ramping.
 - `Payouts!H` uses a **simplified** manager override on accepted team margin. It does not reproduce the original assessment's full reporting-chain and quota rules.
-- `Payouts!O:P` converts calculated USD commission to local currency using fictional `Parameters` FX rates. Calculations retain precision until presentation.
+- `Payouts!O:P` converts calculated USD commission to local currency using fictional `Parameters` FX rates. Intermediate tier calculations retain precision; the demonstration rounds each rep's final commission to cents before payout aggregation.
 
 ## 8. Reconcile before presenting payouts
 
