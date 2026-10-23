@@ -23,12 +23,12 @@ The fixed **Expected** column is a test fixture for the supplied synthetic datas
 | Metric | Expected, before display rounding |
 | --- | ---: |
 | Accepted worked net revenue | $15,500.000 |
-| Total modeled commission, USD | $888.075 |
+| Total modeled commission, USD | $888.080 |
 | Repriced commission, USD | $916.950 |
-| Accelerator scenario delta, USD | $28.875 |
+| Accelerator scenario delta, USD | $28.870 |
 | Potential naive-join net revenue duplication | $4,500.000 |
 
-The manager's credited revenue is a **rollup** of accepted team revenue; do **not** sum manager carry and individual rep credited revenue to calculate unique business revenue. The payout total is valid because it sums *commissions*, not duplicated revenue.
+The synthetic demonstration rounds each representative's final commission to two decimals before summing totals; the manager's credited revenue is a **rollup** of accepted team revenue; do **not** sum manager carry and individual rep credited revenue to calculate unique business revenue. The payout total is valid because it sums *commissions*, not duplicated revenue.
 
 ## Manual test 1 — Source value propagates to payout and sensitivity
 
