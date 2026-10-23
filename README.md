@@ -21,6 +21,28 @@ The goal was not simply to calculate a payout total. It was to make the process 
 
 The **full model is the primary portfolio project**. The optimized, post-submission QA-reviewed workbook is available here: **[Download the full Excel model](workbook/Sales_Compensation_Portfolio_Reviewed_NOT_SANITIZED.xlsx)** (approximately 29.6 MB). It preserves the populated model rows and formula architecture. GitHub does not preview this large Excel file inline; select **View raw** or **Download raw file** to open it in Microsoft Excel 365. Its source records remain company-provided, so making the repository public requires a separate redistribution decision.
 
+## Inside the Compensation Model
+
+The following selected views illustrate the **calculation output, validation controls, and exception analysis** in the case-study workbook. Employee identifiers are omitted from the payout preview. These are case-study results, **not live payroll records**.
+
+### 1. Final Commission Payouts
+
+![Anonymized final commission payout table showing roles, credited revenue, quota attainment, ramp status, and final commissions](screenshots/01_final_payouts.png)
+
+*Selected formula-driven payout output showing credited revenue, quota attainment, ramp status, currency conversion, and calculated commission.*
+
+### 2. Validation Checks
+
+![Validation summary and selected population, account mapping, ownership, and plan-rule checks](screenshots/02_validation_checks.png)
+
+*Source and plan-rule controls, including account canonicalization and items flagged for review. PASS, INFO, and REVIEW represent different outcomes.*
+
+### 3. Exception Analysis & Financial Risk
+
+![Exceptions ledger highlighting a 43052.51 dollar modeled commission sensitivity and 52 affected payouts](screenshots/03_exception_analysis.png)
+
+*Exception investigation and financial impact sizing. The **$43,052.51** incorrect-join result is a modeled sensitivity—not an actual overpayment.*
+
 ## Business Challenge
 
 Sales compensation calculations can become unreliable when:
