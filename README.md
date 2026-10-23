@@ -85,6 +85,7 @@ A separate, **fully synthetic Excel demonstration** illustrates the core modelin
 - [Technical walkthrough — formulas and model architecture](docs/TECHNICAL_WALKTHROUGH.md)
 - [Validation playbook — controls, expected results, and manual test cases](docs/VALIDATION_PLAYBOOK.md)
 - [Synthetic workbook data dictionary](docs/DATA_DICTIONARY.md)
+- [Synthetic Excel demonstration directory](demo/README.md)
 
 The demonstration uses invented rep identities, transactions, plan parameters, and financial results. It is intentionally simplified and should not be confused with the original 80-representative assessment model. The Excel demonstration file can be added to the repository after final review.
 
