@@ -15,6 +15,12 @@ The assessment involved integrating disconnected CRM, employee, account ownershi
 
 The goal was not simply to calculate a payout total. It was to make the process **accurate, explainable, auditable, and repeatable**.
 
+## Explore the Actual Model
+
+**[Original workbook technical architecture](docs/ORIGINAL_MODEL_ARCHITECTURE.md)** — a walkthrough of the actual 27-sheet assessment model, its 11 source tabs, 107,052 shift records, canonical account mapping, commission calculations, scenario analysis, and validation controls.
+
+The **full model is the primary portfolio project**. An optimized, post-submission QA-reviewed workbook has been prepared separately, reducing file size from approximately 298 MB to 24.6 MB without deleting populated model rows. **It has not yet been uploaded to this repository.** Its source records remain company-provided, so publication requires a separate decision.
+
 ## Business Challenge
 
 Sales compensation calculations can become unreliable when:
@@ -78,9 +84,9 @@ The Excel model was organized around separate layers for:
 
 This separation was intended to make results traceable to underlying records and easier for another analyst to review or update.
 
-## Sanitized Technical Demonstration
+## Optional Synthetic Demonstration
 
-A separate, **fully synthetic Excel demonstration** illustrates the core modeling techniques without sharing company-provided assessment data or the submitted workbook.
+A separate, **fully synthetic Excel demonstration** illustrates a smaller subset of the modeling techniques. It is supplementary; the original 27-sheet case study described above is the primary project.
 
 - [Technical walkthrough — formulas and model architecture](docs/TECHNICAL_WALKTHROUGH.md)
 - [Validation playbook — controls, expected results, and manual test cases](docs/VALIDATION_PLAYBOOK.md)
