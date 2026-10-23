@@ -114,8 +114,4 @@ The workbook uses Microsoft 365 dynamic-array functions and structured reference
 
 The original file also contained extensive formatting on blank rows extending to Excel's last row in three sheets. A separate optimized copy removes **only unused, empty formatted tail rows**. Its populated rows, formulas, cached results, and all other original package components were preserved before the separate QA corrections noted above.
 
-## Publication boundary
 
-The case study was an assessment, **not a production commission or payroll deployment**. The original workbook contains company-provided source records. The portfolio's owner should confirm redistribution rights before making the full workbook publicly available.
-
-For the optional small, fully invented example, see [Synthetic Demonstration](../demo/README.md).
