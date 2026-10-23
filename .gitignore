@@ -1,0 +1,12 @@
+# Never commit source hiring-assessment materials or large working archives.
+*.zip
+*Case Study*.xlsx
+*Case Study*.docx
+*Sales_Compensation_June_2026*.xlsx
+*Sales_Compensation_June_2026*.zip
+*Pre_Finalized*.xlsx
+# Temporary / generated local files
+~$*
+.DS_Store
+__pycache__/
+*.pyc
