@@ -106,16 +106,6 @@ The Excel model was organized around separate layers for:
 
 This separation was intended to make results traceable to underlying records and easier for another analyst to review or update.
 
-## Optional Synthetic Demonstration
-
-A separate, **fully synthetic Excel demonstration** illustrates a smaller subset of the modeling techniques. It is supplementary; the original 27-sheet case study described above is the primary project.
-
-- [Technical walkthrough — formulas and model architecture](docs/TECHNICAL_WALKTHROUGH.md)
-- [Validation playbook — controls, expected results, and manual test cases](docs/VALIDATION_PLAYBOOK.md)
-- [Synthetic workbook data dictionary](docs/DATA_DICTIONARY.md)
-- [Synthetic Excel demonstration directory](demo/README.md)
-
-The demonstration uses invented rep identities, transactions, plan parameters, and financial results. It is intentionally simplified and should not be confused with the original 80-representative assessment model. The Excel demonstration file can be added to the repository after final review.
 
 ## Skills Demonstrated
 
